@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         [WIP] LSS-Statistiken
+// @name         LSS-Statistiken
 // @description  Statistiken für das Leitstellenspiel
 // @author       Martente
 // @match        https://www.leitstellenspiel.de/*
