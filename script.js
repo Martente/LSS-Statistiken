@@ -16,8 +16,6 @@
 (async function () {
     'use strict';
 
-    console.log("[WIP] LSS-Statistiken wurde geladen!");
-
     // Navbar suchen
     const navbar = document.querySelector('.navbar-nav');
     if (navbar === null) {
@@ -41,7 +39,6 @@
     //HTML
     dashboard.innerHTML = `
     <h2>LSS-Statistiken</h2>
-    <p>Die Statistiken aller Leitstellen zusammengerechnet.</p>
     <nav class="lss-tabs">
         <button class="lss-tab active">Gebäude</button>
         <button class="lss-tab">Fahrzeuge</button>
@@ -241,11 +238,9 @@ background-color: #cc3333;
 
     //Öffnen der Seite der Knopf
     link.addEventListener ("click", function() {
-        console.log("Dashboard wird geöffnet...");
         if (!document.body.contains(dashboard)) {
             document.body.appendChild(dashboard);
         }
-        console.log(dashboard);
     });
 
     const [gebaeude, gebaeudetypen, fahrzeugAntwort, fahrzeugtypen] = await Promise.all([
@@ -256,13 +251,10 @@ background-color: #cc3333;
     ]);
 
     const ausruestungsAntwort = await fetch("/api/equipments");
-    console.log("Ausrüstungs-API-Status:", ausruestungsAntwort.status);
 
     const ausruestung = await ausruestungsAntwort.json();
-    console.log("Erste Ausrüstung:", ausruestung[0]);
 
     const fahrzeuge = fahrzeugAntwort.result;
-    console.log(fahrzeugtypen[fahrzeuge[0].vehicle_type]);
 
     //Gebäude Mathe-Man und der kann Mathe, mann!
     const gebaeudeAnzahl = {};
