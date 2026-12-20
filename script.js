@@ -7,9 +7,9 @@
 // @match        https://polizei.leitstellenspiel.de/*
 // @icon         none
 // @version      0.1.0
-// @updateURL    https://raw.githubusercontent.com/DEIN-USERNAME/LSS-Statistiken/main/LSS-Statistiken.user.js
-// @downloadURL  https://raw.githubusercontent.com/DEIN-USERNAME/LSS-Statistiken/main/LSS-Statistiken.user.js
-// @supportURL   https://github.com/DEIN-USERNAME/LSS-Statistiken/issues
+// @updateURL    https://raw.githubusercontent.com/Martente/LSS-Statistiken/main/LSS-Statistiken.user.js
+// @downloadURL  https://raw.githubusercontent.com/Martente/LSS-Statistiken/main/LSS-Statistiken.user.js
+// @supportURL   https://github.com/Martente/LSS-Statistiken/issues
 // @grant        none
 // ==/UserScript==
 
