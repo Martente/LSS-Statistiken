@@ -7,9 +7,12 @@ Ein Tampermonkey-Skript, das Statistiken zum eigenen Account im Leitstellenspiel
 - Gebäudeübersicht
 - Fahrzeugübersicht
 - Ausrüstungsübersicht
-- Sortierte Tabellen
-- Automatisches Laden der Daten beim Öffnen
-- Fehlerbehandlung mit erneuter Lademöglichkeit
+
+## Screenshots
+
+![Gebäude-Seite](image.png)
+![Fahrzeug-Seite](image-1.png)
+![Ausrüstungs-Seite](image-2.png)
 
 ## Installation
 
