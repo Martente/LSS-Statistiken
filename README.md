@@ -10,7 +10,7 @@ Ein Tampermonkey-Skript, das Statistiken zum eigenen Account im Leitstellenspiel
 
 ## Screenshots
 
-![Gebäude-Seite](image.png)
+![Gebäude-Seite](image-3.png)
 ![Fahrzeug-Seite](image-1.png)
 ![Ausrüstungs-Seite](image-2.png)
 
